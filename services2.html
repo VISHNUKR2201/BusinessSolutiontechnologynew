@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly – Services (Home2)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home2.css" />
+</head>
+<body>
+  <div class="h2-subnav">
+    <div class="brand"><a href="home2.html"><img src="image/logo-removebg-preview.webp" alt="Stackly" /></a></div>
+    <div class="toggle" id="h2Toggle">☰</div>
+    <div class="items" id="h2Items">
+      <div class="h2-close" id="h2Close">✕</div>
+      <div class="has-dd"><a href="home2.html" class="active">Home</a>
+        <div class="dd">
+          <a href="index.html">Home page 1</a>
+        </div>
+      </div>
+      <a href="pages.html">Pages</a>
+      <a href="services2.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="features.html">Features</a>
+      <a href="contact2.html">Contact</a>
+    </div>
+  </div>
+
+  <section class="h2-section">
+    <div class="h2-container">
+      <div class="h2-head">
+        <h2>Services</h2>
+        <p>Technology platforms and capabilities engineered for outcomes.</p>
+      </div>
+      <div class="h2-grid">
+        <div class="h2-card" data-topic="gis">
+          <img src="image/gis solutions.webp" alt="GIS" />
+          <h3>GIS & Mapping</h3>
+          <p>Spatial analytics, asset intelligence, and public service platforms.</p>
+          <ul class="h2-points"><li>Enterprise GIS</li><li>Field Data Capture</li><li>Real-time Dashboards</li></ul>
+        </div>
+        <div class="h2-card" data-topic="apps">
+          <img src="assets/Application Services.webp" alt="Apps" />
+          <h3>Application Services</h3>
+          <p>Cloud-native apps, API-first integrations, automation.</p>
+          <ul class="h2-points"><li>Microservices</li><li>CI/CD DevOps</li><li>Observability</li></ul>
+        </div>
+        <div class="h2-card" data-topic="security">
+          <img src="assets/Cybersecurity.webp" alt="Security" />
+          <h3>Cybersecurity</h3>
+          <p>Risk management, identity, and zero-trust architectures.</p>
+          <ul class="h2-points"><li>IAM</li><li>Compliance</li><li>Threat Detection</li></ul>
+        </div>
+        <div class="h2-card" data-topic="infra">
+          <img src="assets/Infrastructure Management.webp" alt="Infra" />
+          <h3>Infrastructure</h3>
+          <p>Resilient infrastructure and network operations at enterprise scale.</p>
+          <ul class="h2-points"><li>Cloud Ops</li><li>SRE</li><li>Cost Optimization</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section brand">
+        <img src="image/logo-removebg-preview.webp" class="footer-logo-img" alt="Stackly Logo">
+        <p>Next-Gen Digital Solutions for modern businesses.</p>
+        <p>
+          Address: MMR Complex, Tech City, Tamil Nadu<br>
+          Phone: +1 8855785460<br>
+          Email: stackly.@info.com
+        </p>
+      </div>
+      <div class="footer-section about">
+        <h3>About Company</h3>
+        <p>We deliver trusted digital solutions for businesses worldwide.</p>
+        <a class="footer-btn" href="pages.html">More Info</a>
+        <a class="footer-btn" href="contact2.html">Contact Us</a>
+      </div>
+      <div class="footer-section links">
+        <h3>Help Us</h3>
+        <ul>
+          <li><a href="home2.html">Home</a></li>
+          <li><a href="services2.html">Service</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="contact2.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section newsletter">
+        <h3>Newsletter</h3>
+        <div class="social-icons">
+          <a href="404-home2.html"><img src="image/fb.webp"></a>
+          <a href="404-home2.html"><img src="image/insta.webp"></a>
+          <a href="404-home2.html"><img src="image/link.webp"></a>
+        </div>
+      </div>
+      <div class="footer-section map">
+        <h3>Company Map</h3>
+        <a class="footer-btn" href="https://maps.app.goo.gl/QSSo3Cw2EoKGrnJA8" target="_blank" rel="noopener">Open Map</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2024 Stackly — All Rights Reserved</div>
+  </footer>
+  <!-- Modal markup retained but disabled by script -->
+  <div id="h2Modal" class="h2-modal" aria-hidden="true" style="display:none"></div>
+
+  <script>
+    (function(){
+      const t = document.getElementById('h2Toggle');
+      const items = document.getElementById('h2Items');
+      if(t && items){
+        const open = function(e){ e && e.preventDefault(); items.classList.toggle('active'); };
+        t.addEventListener('click', open);
+        t.addEventListener('touchstart', function(e){ e.preventDefault(); open(e); }, { passive:false });
+        var c = document.getElementById('h2Close');
+        if(c){ c.addEventListener('click', function(){ items.classList.remove('active'); }); }
+        items.querySelectorAll('a').forEach(function(link){ link.addEventListener('click', function(){ items.classList.remove('active'); }); });
+      }
+    })();
+  </script>
+  <script>
+    (function(){
+      document.querySelectorAll('.h2-card[data-topic]').forEach(function(c){
+        c.style.cursor = 'pointer';
+        c.addEventListener('click', function(){ window.location.href = '404-home2.html'; });
+        c.addEventListener('keypress', function(e){ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); window.location.href = '404-home2.html'; } });
+      });
+    })();
+  </script>
+</body>
+</html>

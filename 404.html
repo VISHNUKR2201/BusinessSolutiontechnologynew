@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 – Page Not Found</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="header header-light">
+    <nav class="nav">
+      <div class="nav-logo">
+        <a href="index.html">
+          <img src="assets/logo-removebg-preview.png" alt="Stackly Logo" class="logo-img">
+        </a>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="career.html">Career</a></li>
+        <li><a href="hr-employers.html">HR Employers</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li id="navAuthItemPlaceholder"><a href="login.html">Login</a> / <a href="signup.html">Signup</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle">☰</div>
+      <div class="nav-close" id="navClose">✕</div>
+    </nav>
+  </header>
+
+  <main class="page">
+    <div style="max-width:900px;margin:0 auto;padding:40px 20px;display:flex;justify-content:center;">
+      <div style="background:#e5e7eb;border-radius:24px;padding:40px 30px;box-shadow:0 10px 30px rgba(0,0,0,0.15);text-align:center;width:100%;">
+        <div style="font-size:120px;font-weight:900;color:#06b6d4;line-height:1;">404</div>
+        <h1 style="margin-top:10px;font-size:28px;color:#111827;">Oops! Page Not Found</h1>
+        <p style="margin-top:8px;color:#6b7280;">Sorry, the page you are looking for doesn't exist or has been moved.</p>
+        <div style="display:flex;justify-content:center;gap:16px;margin-top:24px;flex-wrap:wrap;">
+          <a href="index.html" style="background:#2563eb;color:#fff;padding:12px 20px;border-radius:14px;font-weight:700;text-decoration:none;">GO TO HOME</a>
+          <a href="services.html" style="background:#ef4444;color:#fff;padding:12px 20px;border-radius:14px;font-weight:700;text-decoration:none;">SERVICES</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section brand">
+        <img src="assets/logo-removebg-preview.png" class="footer-logo-img" alt="Stackly Logo">
+        <p>Next-Gen Digital Solutions for modern businesses.</p>
+        <p>Address: MMR Complex, Tech City, Tamil Nadu<br>Phone: +1 8855785460<br>Email: stackly.@info.com</p>
+      </div>
+      <div class="footer-section about">
+        <h3>About Company</h3>
+        <p>We deliver trusted digital solutions for businesses worldwide.</p>
+        <a class="footer-btn" href="about.html">More Info</a>
+        <a class="footer-btn" href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-section links">
+        <h3>Help Us</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Service</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section newsletter">
+        <h3>Newsletter</h3>
+          <div class="social-icons">
+            <a href="404.html"><img src="assets/fb.png"></a>
+            <a href="404.html"><img src="assets/insta.png"></a>
+            <a href="404.html"><img src="assets/link.png"></a>
+          </div>
+        <form class="search-bar">
+          <input type="text" placeholder="Search here...">
+          <button type="submit">Go</button>
+        </form>
+        <p class="note">Stay updated with Stackly technology insights.</p>
+        </div>
+        <div class="footer-section map">
+          <h3>Company Map</h3>
+          <a class="footer-btn" href="https://maps.app.goo.gl/QSSo3Cw2EoKGrnJA8" target="_blank" rel="noopener">Open Map</a>
+        </div>
+    </div>
+    <div class="footer-bottom">© 2024 Stackly — All Rights Reserved</div>
+  </footer>
+
+  <script>
+    (function(){
+      function safeOpen(){
+        var t = document.getElementById('navToggle');
+        var m = document.getElementById('navMenu');
+        if(!t || !m) return;
+        var open = function(e){
+          if(e) e.preventDefault();
+          var isActive = m.classList.toggle('active');
+          if(isActive){
+            m.style.position='fixed';
+            m.style.right='0';
+            m.style.top='0';
+            m.style.left='';
+            m.style.display='flex';
+            m.style.zIndex='100000';
+            m.style.width='85vw';
+          } else {
+            m.style.right='';
+            m.style.display='';
+          }
+        };
+      t.addEventListener('click', open);
+      t.addEventListener('touchstart', function(e){ e.preventDefault(); open(e); }, { passive:false });
+      var c = document.getElementById('navClose');
+      if(c){ c.addEventListener('click', function(){ m.classList.remove('active'); m.style.right=''; m.style.display=''; }); }
+    }
+      if(document.readyState==='loading'){
+        document.addEventListener('DOMContentLoaded', safeOpen);
+      } else {
+        safeOpen();
+      }
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

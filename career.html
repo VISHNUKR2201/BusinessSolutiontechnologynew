@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career – Stackly</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+   <!-- NAVBAR -->
+<header class="header header-light">
+    <nav class="nav">
+
+        <div class="nav-logo">
+            <a href="index.html">
+                <img src="image/logo-removebg-preview.webp" 
+                     alt="Stackly Logo"
+                     class="logo-img">
+            </a>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li class="has-dd"><a href="index.html">Home</a>
+              <div class="dd">
+                <a href="home2.html">Home page 2</a>
+              </div>
+            </li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="hr-employers.html">HR Employers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li id="navAuthItemPlaceholder"><a href="login.html">Login</a> / <a href="signup.html">Signup</a></li>
+        </ul>
+
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <div class="nav-close" id="navClose">✕</div>
+    </nav>
+</header>
+
+
+<main class="career-page">
+
+    <!-- CAREER HERO SECTION -->
+    <section class="about-hero" style="position:relative; padding:80px 60px;">
+        <div style="text-align:center;">
+            <h1>Join Our <span class="highlight">Team</span></h1>
+            <p style="margin-top:12px;color:#555;font-size:18px;max-width:700px;margin-left:auto;margin-right:auto;">
+                Discover exciting career opportunities and become part of our innovative team building next-generation digital solutions.
+            </p>
+        </div>
+        <button id="pageDown" class="page-down-btn" aria-label="Scroll down">↓</button>
+    </section>
+
+    <!-- 🟩 OPENINGS SECTION -->
+    <section class="career-section container">
+        <h2 class="career-heading text-center">Openings</h2>
+
+        <div class="career-grid">
+            <div class="career-card" onclick="openJobModal('SEO & Digital Marketing', 'Calicut', '0–1 Year', 'Full Time', 'Develop and execute digital marketing strategies, manage SEO campaigns, analyze website traffic and optimize content for search engines.')">
+                <img src="image/seo trainee.webp" class="career-img" />
+                <h3>SEO & Digital Marketing</h3>
+                <p class="location">Calicut • 0–1 Year • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Web GIS Engineer', 'Bangalore', '1–3 Years', 'Full Time', 'Design and develop GIS web applications, implement spatial databases, and create interactive mapping solutions.')">
+                <img src="assets/GIS Solutions1" class="career-img" />
+                <h3>Web GIS Engineer</h3>
+                <p class="location">Bangalore • 1–3 Years • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Frontend Developer', 'Remote', '2–4 Years', 'Full Time', 'Build responsive web interfaces, implement UI/UX designs, and optimize application performance.')">
+                <img src="assets/Frontend Developer.jpg" class="career-img" />
+                <h3>Frontend Developer</h3>
+                <p class="location">Remote • 2–4 Years • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Cloud Engineer', 'Hyderabad', '1–3 Years', 'Full Time', 'Design cloud infrastructure, implement DevOps practices, and ensure system scalability and security.')">
+                <img src="assets/cloud-architect-pressing-cloud-engineering-KR12Y5.jpg" class="career-img" />
+                <h3>Cloud Engineer</h3>
+                <p class="location">Hyderabad • 1–3 Years • Full Time</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 🟦 INTERNSHIP SECTION -->
+    <section class="career-section container">
+        <h2 class="career-heading text-center">Internship Opportunities</h2>
+
+        <div class="career-grid">
+
+            <div class="career-card" onclick="openJobModal('Business Development Executive Trainee', 'Calicut', 'Fresher', 'Full Time', 'Learn business development strategies, client relationship management, and sales processes. Work on real client projects and market research.')">
+                <img src="assets/Business Development Executive Trainee.jpg" class="career-img" />
+                <h3>Business Development Executive Trainee</h3>
+                <p class="location">Calicut • Fresher • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Marketing Executive Trainee', 'Calicut', 'Fresher', 'Full Time', 'Assist in marketing campaigns, social media management, content creation, and market analysis.')">
+                <img src="assets/Marketing Executive Trainee" class="career-img" />
+                <h3>Marketing Executive Trainee</h3>
+                <p class="location">Calicut • Fresher • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Web Developer Trainee', 'Calicut', 'Fresher', 'Full Time', 'Learn web development technologies, build responsive websites, and work on frontend/backend projects.')">
+                <img src="assets/Web Developer Trainee" class="career-img" />
+                <h3>Web Developer Trainee</h3>
+                <p class="location">Calicut • Fresher • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('SEO Trainee', 'Calicut', 'Fresher', 'Full Time', 'Learn SEO techniques, keyword research, on-page optimization, and analytics tools.')">
+                <img src="assets/SEO Trainee.jpg" class="career-img" />
+                <h3>SEO Trainee</h3>
+                <p class="location">Calicut • Fresher • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Digital Marketing Trainee', 'Calicut', 'Fresher', 'Full Time', 'Master digital marketing channels, PPC campaigns, email marketing, and conversion optimization.')">
+                <img src="assets/Digital Marketing Traine.jpg" class="career-img" />
+                <h3>Digital Marketing Trainee</h3>
+                <p class="location">Calicut • Fresher • Full Time</p>
+            </div>
+
+            <div class="career-card" onclick="openJobModal('Customer Support Trainee', 'Calicut', 'Fresher', 'Full Time', 'Learn customer service best practices, handle client queries, and support ticket management.')">
+                <img src="assets/Customer Support Trainee.png" class="career-img" />
+                <h3>Customer Support Trainee</h3>
+                <p class="location">Calicut • Fresher • Full Time</p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- MODAL FOR JOB DETAILS -->
+<div id="jobModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeJobModal"></span>
+        <div id="jobModalBody"></div>
+    </div>
+</div>
+
+<!-- MODAL FOR CULTURE DETAILS -->
+<div id="cultureModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeCultureModal">&times;</span>
+        <div id="cultureModalBody"></div>
+    </div>
+</div>
+
+<!-- MODAL FOR HR DETAILS -->
+<div id="hrModal" class="modal">
+    <div class="modal-content">
+        <span class="close" id="closeHrModal">&times;</span>
+        <div id="hrModalBody"></div>
+    </div>
+</div>
+
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- BRAND / ADDRESS -->
+        <div class="footer-section brand">
+    <img src="assets/logo-removebg-preview.png" class="footer-logo-img" alt="Stackly Logo">
+            <p>Next-Gen Digital Solutions for modern businesses.</p>
+            
+            <p>
+                Address: MMR Complex, Tech City, Tamil Nadu<br>
+                Phone: +1 8855785460<br>
+                Email: stackly.@info.com
+            </p>
+        </div>
+
+        <!-- ABOUT COMPANY -->
+        <div class="footer-section about">
+            <h3>About Company</h3>
+            <p>We deliver trusted digital solutions for businesses worldwide.</p>
+
+            <a class="footer-btn" href="about.html">More Info</a>
+            <a class="footer-btn" href="contact.html">Contact Us</a>
+        </div>
+
+        <!-- HELP LINKS -->
+        <div class="footer-section links">
+          <h3>Help Us</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Service</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-section newsletter">
+            <h3>Newsletter</h3>
+
+            <div class="social-icons">
+                <a href="404.html"><img src="assets/fb.png"></a>
+                <a href="404.html"><img src="assets/insta.png"></a>
+                <a href="404.html"><img src="assets/link.png"></a>
+            </div>
+
+        </div>
+        <div class="footer-section map">
+            <h3>Company Map</h3>
+            <a class="footer-btn" href="https://maps.app.goo.gl/QSSo3Cw2EoKGrnJA8" target="_blank" rel="noopener">Open Map</a>
+        </div>
+  </footer>
+<script>
+  (function(){
+    function safeOpen(){
+      var t = document.getElementById('navToggle');
+      var m = document.getElementById('navMenu');
+      if(!t || !m) return;
+      var open = function(e){
+        if(e) e.preventDefault();
+        var isActive = m.classList.toggle('active');
+        if(isActive){
+          m.style.position='fixed';
+          m.style.right='0';
+          m.style.top='0';
+          m.style.display='flex';
+        } else {
+          m.style.right='';
+          m.style.display='';
+        }
+      };
+      t.addEventListener('click', open);
+      t.addEventListener('touchstart', function(e){ e.preventDefault(); open(e); }, { passive:false });
+      var c = document.getElementById('navClose');
+      if(c){ c.addEventListener('click', function(){ m.classList.remove('active'); m.style.right=''; m.style.display=''; }); }
+    }
+    if(document.readyState==='loading'){
+      document.addEventListener('DOMContentLoaded', safeOpen);
+    } else {
+      safeOpen();
+    }
+  })();
+</script>
+
+<script>
+    // Page down button scroll
+    const pageDownBtn = document.getElementById('pageDown');
+    if (pageDownBtn) {
+        pageDownBtn.addEventListener('click', () => {
+            document.querySelector('.career-section').scrollIntoView({ behavior: 'smooth' });
+        });
+    }
+</script>
+
+    <script src="script.js"></script>
+    </body>
+    </html>

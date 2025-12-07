@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Not Found – Home 2</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="home2.css" />
+</head>
+<body class="h2-body">
+  <div class="h2-subnav">
+    <div class="brand"><a href="home2.html"><img src="assets/logo-removebg-preview.png" alt="Stackly" /></a></div>
+    <div class="items" id="h2Items">
+      <div class="h2-close" id="h2Close">✕</div>
+      <div class="has-dd"><a href="home2.html" class="active">Home</a>
+        <div class="dd">
+          <a href="index.html">Home page 1</a>
+        </div>
+      </div>
+      <a href="pages.html">Pages</a>
+      <a href="services2.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="features.html">Features</a>
+      <a href="home2.html#contact2">Contact</a>
+    </div>
+  </div>
+
+  <section class="h2-section reveal" style="min-height:60vh; display:flex; align-items:center;">
+    <div class="h2-container" style="text-align:center;">
+      <h2 style="font-size:42px;">404 — Page Not Ready</h2>
+      <p style="max-width:720px; margin:10px auto; color:#9ca3af;">This section is coming soon for Home page 2. Please use the navigation or go back to the Home2 pages.</p>
+      <div style="display:flex; gap:12px; justify-content:center; margin-top:14px;">
+        <a href="home2.html" class="h2-btn h2-btn-primary">Go to Home 2</a>
+        <a href="pages.html" class="h2-btn h2-btn-ghost">View Pages</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section brand">
+        <img src="assets/logo-removebg-preview.png" class="footer-logo-img" alt="Stackly Logo">
+        <p>Next-Gen Digital Solutions for modern businesses.</p>
+        <p>
+          Address: MMR Complex, Tech City, Tamil Nadu<br>
+          Phone: +1 8855785460<br>
+          Email: stackly.@info.com
+        </p>
+      </div>
+      <div class="footer-section about">
+        <h3>About Company</h3>
+        <p>We deliver trusted digital solutions for businesses worldwide.</p>
+        <a class="footer-btn" href="pages.html">More Info</a>
+        <a class="footer-btn" href="contact2.html">Contact Us</a>
+      </div>
+      <div class="footer-section links">
+        <h3>Help Us</h3>
+        <ul>
+          <li><a href="home2.html">Home</a></li>
+          <li><a href="services2.html">Service</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="contact2.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section newsletter">
+        <h3>Newsletter</h3>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/" target="_blank"><img src="assets/fb.png"></a>
+          <a href="https://www.instagram.com/" target="_blank"><img src="assets/insta.png"></a>
+          <a href="https://www.linkedin.com/in?_l=en_US" target="_blank"><img src="assets/link.png"></a>
+        </div>
+        <form class="search-bar">
+          <input type="text" placeholder="Search here...">
+          <button type="submit">Go</button>
+        </form>
+        <p class="note">Stay updated with Stackly technology insights.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2024 Stackly — All Rights Reserved</div>
+  </footer>
+</body>
+</html>
+  <script>
+    (function(){
+      const items = document.getElementById('h2Items');
+      var c = document.getElementById('h2Close');
+      if(items && c){ c.addEventListener('click', function(){ items.classList.remove('active'); }); }
+    })();
+  </script>
